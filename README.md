@@ -6,4 +6,4 @@
 
 NOTICE: Jawaban soal akan diupload ke repo ini, tapi untuk sekarang coba sendiri aja dulu
 
-<img width="640" height="640" alt="mow" src="https://github.com/user-attachments/assets/60f17e50-edfa-43f9-979d-6c8c4b58e3a5" />
+<img width="200" height="200" alt="mow" src="https://github.com/user-attachments/assets/60f17e50-edfa-43f9-979d-6c8c4b58e3a5" />
